@@ -1,0 +1,24 @@
+<div class="header">
+  Instituto Tecnológico de Frontera Comalapa
+</div>
+
+<div class="container">
+
+  <img *ngIf="imagen" [src]="imagen" class="login-image">
+
+  <h2>Acceso {{ tipo }}</h2>
+
+  <p>Ingresa con tu usuario y contraseña</p>
+
+  <input type="text" placeholder="Usuario">
+  <input type="password" placeholder="Contraseña">
+
+  <button>Iniciar sesión</button>
+  <button class="secondary">Registrarse</button>
+
+  <footer>
+        <p>© 2026 Portal de solicitudes</p>
+        <p>Tec Frontera Comalapa</p>
+    </footer>
+
+</div>
